@@ -2,6 +2,29 @@
 
 [English README](./README.en.md)
 
+## 与原版的差别
+
+本仓库是基于原版 `CPA Usage Keeper` 的功能扩展版。
+
+来源：
+
+- 原版仓库：https://github.com/Willxup/cpa-usage-keeper
+- 基准提交：`3f67795`，`Merge pull request #86 from Willxup/fix/openai-compatibility-base-url-display`
+
+相比原版，本版本主要增加了 Codex 周限额度估计：
+
+- 在 Credentials 页面为 Codex auth file 显示每周额度估计，单位为美元，例如 `$190/wk`。
+- 优先读取 ChatGPT/Codex 官方 `daily-workspace-usage-counts` 返回的 `credits`，再按 `$0.04 / credit` 换算为美元。
+- 如果官方 credits 不可用，会回退到 Usage Keeper 本地 usage events 与已保存的 model pricing 估算。
+- quota API 的 Weekly 行新增 `metric`、`estimateSource`、`used`、`limit`、`remaining` 等字段，前端据此展示周限和剩余额度。
+- 保留原版的 usage 统计、pricing、request events、Credentials、Docker/systemd 等能力。
+
+注意：
+
+- 官方 credits 口径由 Codex 服务端统计，通常比本地 token pricing 估算更接近真实周限。
+- 本地 fallback 估算依赖 Usage Keeper 是否完整记录请求，以及 Pricing 中模型价格是否配置准确。
+- 本仓库不包含个人 `.env`、运行时 `data`、日志或本地构建备份。
+
 `CPA Usage Keeper` 是一个独立的 CPA 用量持久化与可视化服务。
 
 它依赖 [CLIProxyAPI（CPA）](https://github.com/router-for-me/CLIProxyAPI) 作为后端 CPA 数据来源，目标是在 CPA 之上补充持久化存储与统计分析能力。服务会从 CPA Redis usage 队列消费事件并写入 SQLite，定时拉取 CPA metadata，暴露聚合 API，并提供内置 Web Dashboard 用于查看 usage、pricing、request health 和 model/API 维度的统计信息。

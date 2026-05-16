@@ -2,6 +2,29 @@
 
 [中文说明](./README.md)
 
+## Differences From Upstream
+
+This repository is a feature fork of the original `CPA Usage Keeper`.
+
+Source:
+
+- Upstream repository: https://github.com/Willxup/cpa-usage-keeper
+- Base commit: `3f67795`, `Merge pull request #86 from Willxup/fix/openai-compatibility-base-url-display`
+
+Main difference from upstream: this fork adds Codex weekly quota estimates in USD.
+
+- The Credentials page displays an estimated weekly limit for Codex auth files, for example `$190/wk`.
+- The backend prefers official ChatGPT/Codex `daily-workspace-usage-counts` `credits`, then converts credits to USD with `$0.04 / credit`.
+- When official credits are unavailable, it falls back to local Usage Keeper usage events plus saved model pricing.
+- Weekly quota API rows include additional fields such as `metric`, `estimateSource`, `used`, `limit`, and `remaining`, which the frontend uses to show weekly limit and remaining amount.
+- Existing upstream capabilities such as usage analytics, pricing, request events, Credentials, Docker, and systemd deployment are preserved.
+
+Notes:
+
+- Official credits are calculated by the Codex service and are usually closer to the actual weekly quota than local token-pricing estimates.
+- The local fallback estimate depends on complete Usage Keeper event capture and accurate model pricing configuration.
+- This repository does not include personal `.env` files, runtime `data`, logs, or local build backups.
+
 CPA Usage Keeper is a standalone CPA usage persistence and dashboard service.
 
 It relies on [CLIProxyAPI (CPA)](https://github.com/router-for-me/CLIProxyAPI) as the backend CPA data source and adds persistent storage and statistical analysis capabilities on top of CPA. The service consumes events from the CPA Redis usage queue into SQLite, periodically pulls CPA metadata, exposes aggregation APIs, and serves a built-in web dashboard for usage, pricing, request health, and model/API statistics.
