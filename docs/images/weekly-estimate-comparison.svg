@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title desc">
+  <title id="title">CPA Usage Keeper weekly estimate comparison</title>
+  <desc id="desc">An anonymized Credentials page comparison showing the upstream layout and the fork layout with Codex weekly dollar estimate badges.</desc>
+  <defs>
+    <filter id="shadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f172a" flood-opacity="0.10" />
+    </filter>
+    <linearGradient id="greenTrack" x1="0" x2="1">
+      <stop offset="0" stop-color="#16a34a" />
+      <stop offset="1" stop-color="#22c55e" />
+    </linearGradient>
+    <linearGradient id="redTrack" x1="0" x2="1">
+      <stop offset="0" stop-color="#dc2626" />
+      <stop offset="1" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="310" fill="#f8fafc" />
+
+  <text x="30" y="38" fill="#0f172a" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="800">Credentials comparison</text>
+  <text x="30" y="62" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Anonymized example based on the Codex weekly quota estimate layout.</text>
+
+  <g transform="translate(30 92)" filter="url(#shadow)">
+    <rect width="1140" height="82" rx="16" fill="#ffffff" stroke="#e5e7eb" />
+    <rect x="0" y="0" width="8" height="82" rx="4" fill="#cbd5e1" />
+    <text x="26" y="25" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">UPSTREAM</text>
+    <rect x="26" y="38" width="150" height="13" rx="6.5" fill="#d1d5db" />
+    <rect x="26" y="58" width="54" height="22" rx="11" fill="#f8fafc" stroke="#d1d5db" />
+    <text x="39" y="73" fill="#374151" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">codex</text>
+    <rect x="86" y="58" width="52" height="22" rx="11" fill="#dcfce7" stroke="#86efac" />
+    <text x="99" y="73" fill="#166534" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">Team</text>
+    <rect x="144" y="58" width="46" height="22" rx="11" fill="#dcfce7" stroke="#86efac" />
+    <text x="157" y="73" fill="#166534" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">14d</text>
+
+    <g transform="translate(292 18)">
+      <rect width="105" height="46" rx="12" fill="#ffffff" stroke="#e5e7eb" />
+      <text x="14" y="18" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800">REQUESTS</text>
+      <text x="14" y="36" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">953</text>
+    </g>
+    <g transform="translate(414 18)">
+      <rect width="105" height="46" rx="12" fill="#ffffff" stroke="#e5e7eb" />
+      <text x="14" y="18" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800">TOKENS</text>
+      <text x="14" y="36" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">128.95M</text>
+    </g>
+
+    <text x="640" y="25" fill="#334155" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">5h</text>
+    <rect x="640" y="38" width="210" height="7" rx="3.5" fill="#e5e7eb" />
+    <rect x="640" y="38" width="197" height="7" rx="3.5" fill="url(#greenTrack)" />
+    <text x="819" y="25" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">7% used</text>
+
+    <text x="890" y="25" fill="#334155" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Weekly</text>
+    <rect x="890" y="38" width="220" height="7" rx="3.5" fill="#e5e7eb" />
+    <rect x="890" y="38" width="4" height="7" rx="3.5" fill="url(#redTrack)" />
+    <text x="1055" y="25" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">99% used</text>
+    <text x="890" y="64" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">percent and reset only</text>
+  </g>
+
+  <g transform="translate(30 194)" filter="url(#shadow)">
+    <rect width="1140" height="82" rx="16" fill="#ffffff" stroke="#e5e7eb" />
+    <rect x="0" y="0" width="8" height="82" rx="4" fill="#10b981" />
+    <text x="26" y="25" fill="#047857" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">THIS FORK</text>
+    <rect x="26" y="38" width="150" height="13" rx="6.5" fill="#d1d5db" />
+    <rect x="26" y="58" width="54" height="22" rx="11" fill="#f8fafc" stroke="#d1d5db" />
+    <text x="39" y="73" fill="#374151" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700">codex</text>
+    <rect x="86" y="58" width="52" height="22" rx="11" fill="#dcfce7" stroke="#86efac" />
+    <text x="99" y="73" fill="#166534" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">Team</text>
+    <rect x="144" y="58" width="72" height="22" rx="11" fill="#ccfbf1" stroke="#5eead4" />
+    <text x="157" y="73" fill="#0f766e" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="900">$208/wk</text>
+    <rect x="222" y="58" width="46" height="22" rx="11" fill="#dcfce7" stroke="#86efac" />
+    <text x="235" y="73" fill="#166534" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">14d</text>
+
+    <g transform="translate(292 18)">
+      <rect width="105" height="46" rx="12" fill="#ffffff" stroke="#e5e7eb" />
+      <text x="14" y="18" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800">REQUESTS</text>
+      <text x="14" y="36" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">953</text>
+    </g>
+    <g transform="translate(414 18)">
+      <rect width="105" height="46" rx="12" fill="#ffffff" stroke="#e5e7eb" />
+      <text x="14" y="18" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="800">TOKENS</text>
+      <text x="14" y="36" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="15" font-weight="800">128.95M</text>
+    </g>
+
+    <text x="640" y="25" fill="#334155" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">5h</text>
+    <rect x="640" y="38" width="210" height="7" rx="3.5" fill="#e5e7eb" />
+    <rect x="640" y="38" width="197" height="7" rx="3.5" fill="url(#greenTrack)" />
+    <text x="819" y="25" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">7% used</text>
+
+    <text x="890" y="25" fill="#334155" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">Weekly</text>
+    <rect x="890" y="38" width="220" height="7" rx="3.5" fill="#e5e7eb" />
+    <rect x="890" y="38" width="4" height="7" rx="3.5" fill="url(#redTrack)" />
+    <text x="1055" y="25" fill="#111827" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">99% used</text>
+    <text x="890" y="64" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">$205 / $208</text>
+    <text x="1062" y="64" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13">$2.08 left</text>
+  </g>
+</svg>

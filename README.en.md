@@ -25,6 +25,12 @@ Notes:
 - The local fallback estimate depends on complete Usage Keeper event capture and accurate model pricing configuration.
 - This repository does not include personal `.env` files, runtime `data`, logs, or local build backups.
 
+Visual comparison:
+
+![Codex weekly estimate comparison](./docs/images/weekly-estimate-comparison.svg)
+
+The anonymized example above highlights the difference: upstream shows only account type, plan, and remaining days, while this fork adds a `$208/wk` weekly estimate badge after the plan badge and before the date badge, plus `$205 / $208` and remaining amount in the Weekly quota row.
+
 CPA Usage Keeper is a standalone CPA usage persistence and dashboard service.
 
 It relies on [CLIProxyAPI (CPA)](https://github.com/router-for-me/CLIProxyAPI) as the backend CPA data source and adds persistent storage and statistical analysis capabilities on top of CPA. The service consumes events from the CPA Redis usage queue into SQLite, periodically pulls CPA metadata, exposes aggregation APIs, and serves a built-in web dashboard for usage, pricing, request health, and model/API statistics.
